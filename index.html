@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo - Guilherme Schlieck Horst</title>
+  <meta name="description" content="Currículo online de Guilherme Schlieck Horst, profissional da área de Tecnologia/Design.">
+  <meta name="keywords" content="Currículo, Guilherme Schlieck Horst, Profissional, Experiência, Educação, Contato">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+    body {
+      background-color: #000;
+      color: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      font-size: 16px;
+    }
+    .curriculo {
+      background-color: #121212;
+      width: 100%;
+      max-width: 1000px;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+      padding: 40px;
+      transition: all 0.3s ease-in-out;
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+    }
+    .curriculo:hover {
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      object-fit: cover;
+      border: 5px solid #007bff;
+      transition: transform 0.3s ease-in-out;
+    }
+    .header img:hover {
+      transform: scale(1.1);
+    }
+    .header h1 {
+      font-size: 2.5em;
+      color: #fff;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      transition: color 0.3s ease;
+    }
+    .header h1:hover {
+      color: #007bff;
+    }
+    .header p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+    .secoes {
+      display: flex;
+      flex-direction: column;
+    }
+    .secao {
+      margin-bottom: 30px;
+      transition: transform 0.3s ease;
+    }
+    .secao:hover {
+      transform: translateX(10px);
+    }
+    .secao h2 {
+      font-size: 1.7em;
+      color: #007bff;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 5px;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    .secao h2::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: #007bff;
+      bottom: -5px;
+      left: 50%;
+      transition: width 0.3s ease, left 0.3s ease;
+    }
+    .secao h2:hover {
+      color: #0056b3;
+    }
+    .secao h2:hover::after {
+      width: 100%;
+      left: 0;
+    }
+    .secao ul {
+      list-style-type: none;
+    }
+    .secao ul li {
+      font-size: 1.1em;
+      margin-bottom: 12px;
+      color: #ddd;
+      line-height: 1.6;
+      transition: color 0.3s ease;
+    }
+    .secao ul li i {
+      margin-right: 10px;
+      color: #007bff;
+    }
+    .secao ul li:hover {
+      color: #007bff;
+    }
+    .secao ul li a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    .secao ul li a:hover {
+      color: #0056b3;
+    }
+    .contato a {
+      text-decoration: none;
+      color: #007bff;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    .contato a:hover {
+      color: #0056b3;
+    }
+    @media (max-width: 768px) {
+      .curriculo {
+        width: 100%;
+      }
+      .header h1 {
+        font-size: 2.2em;
+      }
+      .secao h2 {
+        font-size: 1.5em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="curriculo">
+    <div class="header">
+      <img src="fotoDperfil.jpg" alt="My Self">
+      <h1>Guilherme Schlieck Horst</h1>
+      <p>Técnico em TI</p>
+    </div>
+    <div class="secoes">
+      <div class="secao" id="sobre">
+        <h2>Sobre</h2>
+        <p>Sou técnico em TI, atualemnte trabalhando para a Randstad de São Paulo como terceirizado, estou cursando atualmente na área de TI, tenho experiencia em montagem e manutenção, redes, e no momento estou no treinamento de programação em C# e html.</p>
+      </div>
+      <div class="secao" id="experiencia">
+        <h2>Experiência Profissional</h2>
+        <ul>
+          <li><i class="fas fa-briefcase"></i> Allesgut - Auxiliar Administrativo (05/2022 - 03/2024)</li>
+          <li><i class="fas fa-briefcase"></i> Randstad - Técnico em TI (09/2024 - atualmente)</li>
+        </ul>
+      </div>
+      <div class="secao" id="educacao">
+        <h2>Educação</h2>
+        <ul>
+          <li><i class="fas fa-graduation-cap"></i> EMEF Leopoldo Klepker – Ensino Fundamental (2010 - 2020)</li>
+          <li><i class="fas fa-graduation-cap"></i> Escola Estadual Gomes Freire de Andrade – Ensino Médio (2021 - 2023)</li>
+          <li><i class="fas fa-graduation-cap"></i> Escola Profissionalizante de Estrela – Técnico em Informática (2023 - Atualmente)</li>
+        </ul>
+      </div>
+      <div class="secao contato" id="contato">
+        <h2>Contato</h2>
+        <ul>
+          <li><i class="fas fa-envelope"></i> Email: <a href="mailto:gui.s.horst@gmail.com">gui.s.horst@gmail.com</a></li>
+          <li><i class="fas fa-phone"></i> Telefone: <a href="https://wa.me/5551980341440">(51) 98034-1440</a></li>
+          <li><i class="fab fa-linkedin"></i> LinkedIn: <a href="https://www.linkedin.com/in/guilherme-s-horst" target="_blank">www.linkedin.com/in/guilherme-s-horst</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
